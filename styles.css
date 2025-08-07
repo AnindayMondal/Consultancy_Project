@@ -1,0 +1,247 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  line-height: 1.6;
+  background: #2d2e33;
+  color: #fff;
+}
+
+a {
+  text-decoration: none;
+  color: #ff6a00;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #ff6a00;
+  padding: 1rem 2rem;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.navbar a {
+  margin: 0 1rem;
+  color: #fff;
+}
+.search-button {
+    background: none;
+    margin-right: 5%;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+}
+.magnifying-glass {
+    display: inline-block;
+    width: 16px;
+    height: 16px;
+    border: 2px solid currentColor;
+    border-radius: 50%;
+    position: relative;
+}
+
+.magnifying-glass::after {
+    content: '';
+    position: absolute;
+    border-radius: 25px;
+    bottom: -1px;
+    right: -6px;
+    width: 8px;
+    height: 2px;
+    background: currentColor;
+    transform: rotate(45deg);
+    transform-origin: top left;
+}
+.hero {
+  position: relative;
+  padding: 2rem;
+  text-align: center;
+  height: 600px;
+}
+.hero-img {
+  width: 50%;
+  max-height: 100%;
+  object-fit: cover;
+}
+
+.hero-text {
+  position: absolute;
+  background: #fff;
+  color: #000;
+  padding: 1rem;
+  margin-top: -130px;
+  max-width: 500px;
+  left: 400px;
+}
+
+.hero-text .btn {
+  display: inline-block;
+  margin-top: 1rem;
+  background: #ff6a00;
+  color: #fff;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  margin-right: 300px;
+}
+
+.problems {
+  padding: 2rem;
+  text-align: center;
+}
+.problems .btn{
+  display: inline-block;
+  margin-top: 1rem;
+  background: white;
+  color: black;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+}
+
+.projects {
+  padding: 2rem;
+}
+
+.projects h2 {
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1rem;
+}
+
+.card {
+  background: #ff6a00;
+  padding: 1.5rem;
+  text-align: center;
+  border-radius: 6px;
+}
+.stats {
+  background: #ff6a00;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  padding: 2rem;
+  text-align: center;
+}
+
+.stats div {
+  flex: 1 1 150px;
+  margin: 1rem;
+  font-size: 1.2rem;
+}
+
+.stats span {
+  display: block;
+  font-size: 0.9rem;
+  color: white;
+}
+.fa-facebook-f{
+  color: #ff6a00;
+}
+.fa-twitter{
+  color: #ff6a00;
+}
+.fa-instagram{
+  color: #ff6a00;
+}
+.fa-linkedin-in{
+  color: #ff6a00;
+}
+.fa-pinterest-p{
+  color: #ff6a00;
+}
+.contact {
+  padding: 2rem;
+  text-align: center;
+  margin-top: 10px;
+}
+
+.contact-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  margin-top: 5rem;
+  justify-content: center;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),url('/images/form-pic.jpg');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center center;
+  padding: 1rem 2rem;
+}
+
+.contact-info{
+  flex: 1 1 300px;
+  background: none;
+  padding: 1rem;
+  border-radius: 6px;
+} 
+.contact-form {
+  flex: 1 1 200px;
+  background: #ff6a00;
+  padding: 1rem;
+  border-radius: 6px;
+  max-width: 350px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  margin-bottom: 1rem;
+  padding: 0.5rem;
+  border: none;
+  border-radius: 4px;
+}
+
+.contact-form button {
+  width: 100%;
+  background: white;
+  color: #ff6a00;
+  padding: 0.75rem;
+  border: none;
+  border-radius: 4px;
+}
+
+footer {
+  background: #2d2e33;
+  color: #ccc;
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.9rem;
+}
+
+@media only screen and (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .navbar {
+    display: flex;
+    flex-direction: column;
+    margin-top: 1rem;
+  }
+
+  .hero-text {
+    margin-top: 1rem;
+  }
+
+  .stats {
+    flex-direction: column;
+  }
+  .footer {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
